@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English-Janala Project</title>
+    <!--Tailwind and Daisy Ui CDN-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--Font Awesome CDN-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--Google Font CDN-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!--CSS stylesheet-->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header
+      class="flex-col gap-2 mx-auto md:flex-row flex justify-between items-center py-5 px-5 shadow bg-[#edf7ff]"
+    >
+      <!--header left-->
+      <div class="flex items-center">
+        <span class="font-bold text-lg">English</span
+        ><img src="./assets/logo.png" alt="" /><span
+          class="font-semibold text-lg font-bangla"
+          >জানালা</span
+        >
+      </div>
+      <!--header right-->
+      <div class="space-x-3">
+        <button class="btn btn-outline">
+          <img src="./assets/fa-circle-question.png" alt="" />FAQ
+        </button>
+        <button class="btn btn-outline">
+          <img src="./assets/fa-book-open.png" alt="" />Learn
+        </button>
+        <button class="btn btn-outline">
+          <img src="./assets/fa-arrow-right-from-bracket.png" alt="" />Log Out
+        </button>
+      </div>
+    </header>
+    <!-- main Section -->
+    <main
+      class="flex-col-reverse md:flex-row flex justify-between items-center w-11/12 mx-auto"
+    >
+      <!--main section left-->
+      <div class="flex-1">
+        <h1 class="font-bold text-4xl">
+          <span class="text-[#00BCFF]">English</span> is Easy!!
+        </h1>
+        <p class="py-3 font-bangla">
+          আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা
+          আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে
+          অন্য একটি Level এ
+        </p>
+        <form class="flex flex-col gap-2" action="">
+          <input type="text" placeholder="Enter Your Name" class="input" />
+          <input type="text" placeholder="Enter Your password" class="input" />
+          <button type="button" class="btn w-[140px] bg-[#422AD5] text-white">
+            Get Started
+          </button>
+        </form>
+      </div>
+      <!-- main section right -->
+      <div class="flex-1"><img src="./assets/hero-student.png" alt="" /></div>
+    </main>
+
+    <!--Learn Vocabularies Section-->
+    <section class="mt-5 pb-8">
+      <h1 class="font-bold text-4xl text-center mb-5">
+        <span class="text-[#00BCFF]">Let's</span> Learn Vocabularies
+      </h1>
+
+      <div
+        id="level-container"
+        class="flex justify-center gap-4 flex-wrap mb-5"
+      ></div>
+      <div
+        id="words-container"
+        class="grid-cols-1 bg-gray-100 p-10 w-11/12 mx-auto md:grid md:grid-cols-3 md:gap-3"
+      >
+        <div class="mx-auto col-span-full">
+          <h1 class="font-medium font-bangla text-gray-600 mb-3">
+            আপনি এখনো কোন Lesson Select করেননি
+          </h1>
+          <h1 class="font-bold text-2xl">একটি Lesson Select করুন।</h1>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
